@@ -1,0 +1,766 @@
+{
+  "homePersonId": "c001",
+  "people": [
+    {
+      "id": "c001",
+      "name": "Sample Home 001",
+      "short": "Home 001",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Home",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c002",
+      "name": "Sample Parent 002",
+      "short": "Parent 002",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Parent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c003",
+      "name": "Sample Parent 003",
+      "short": "Parent 003",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Parent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c004",
+      "name": "Sample Sibling 004",
+      "short": "Sibling 004",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Sibling",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c005",
+      "name": "Sample Ancestor 005",
+      "short": "Ancestor 005",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Ancestor",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c006",
+      "name": "Sample Spouse 006",
+      "short": "Spouse 006",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c007",
+      "name": "Sample Ancestor 007",
+      "short": "Ancestor 007",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Ancestor",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c008",
+      "name": "Sample Spouse 008",
+      "short": "Spouse 008",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c009",
+      "name": "Sample Ancestor 009",
+      "short": "Ancestor 009",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Ancestor",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c010",
+      "name": "Sample Spouse 010",
+      "short": "Spouse 010",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c011",
+      "name": "Sample Partner 011",
+      "short": "Partner 011",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Partner",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c012",
+      "name": "Sample Half sibling 012",
+      "short": "Half sibling 012",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Half sibling",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c013",
+      "name": "Sample Spouse 013",
+      "short": "Spouse 013",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c014",
+      "name": "Sample Half sibling 014",
+      "short": "Half sibling 014",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Half sibling",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c015",
+      "name": "Sample Half sibling 015",
+      "short": "Half sibling 015",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Half sibling",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c016",
+      "name": "Sample Partner 016",
+      "short": "Partner 016",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Partner",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c017",
+      "name": "Sample Half sibling 017",
+      "short": "Half sibling 017",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Half sibling",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c018",
+      "name": "Sample Half sibling 018",
+      "short": "Half sibling 018",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Half sibling",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c019",
+      "name": "Sample Spouse 019",
+      "short": "Spouse 019",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c020",
+      "name": "Sample Cousin 020",
+      "short": "Cousin 020",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Cousin",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c021",
+      "name": "Sample Cousin 021",
+      "short": "Cousin 021",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Cousin",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c022",
+      "name": "Sample Cousin 022",
+      "short": "Cousin 022",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Cousin",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c023",
+      "name": "Sample Spouse 023",
+      "short": "Spouse 023",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c024",
+      "name": "Sample Cousin 024",
+      "short": "Cousin 024",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Cousin",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c025",
+      "name": "Sample Cousin 025",
+      "short": "Cousin 025",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Cousin",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c026",
+      "name": "Sample Ancestor 026",
+      "short": "Ancestor 026",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Ancestor",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c027",
+      "name": "Sample Ancestor 027",
+      "short": "Ancestor 027",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Ancestor",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c028",
+      "name": "Sample Sibling 028",
+      "short": "Sibling 028",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Sibling",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c029",
+      "name": "Sample Ancestor 029",
+      "short": "Ancestor 029",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Ancestor",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c030",
+      "name": "Sample Ancestor 030",
+      "short": "Ancestor 030",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Ancestor",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c031",
+      "name": "Sample Sibling 031",
+      "short": "Sibling 031",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Sibling",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c032",
+      "name": "Sample Ancestor 032",
+      "short": "Ancestor 032",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Ancestor",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c033",
+      "name": "Sample Ancestor 033",
+      "short": "Ancestor 033",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Ancestor",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c034",
+      "name": "Sample Sibling 034",
+      "short": "Sibling 034",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Sibling",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c035",
+      "name": "Sample Spouse 035",
+      "short": "Spouse 035",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c036",
+      "name": "Sample Cousin 036",
+      "short": "Cousin 036",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c037",
+      "name": "Sample Spouse 037",
+      "short": "Spouse 037",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c038",
+      "name": "Sample Cousin 038",
+      "short": "Cousin 038",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c039",
+      "name": "Sample Spouse 039",
+      "short": "Spouse 039",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c040",
+      "name": "Sample Cousin 040",
+      "short": "Cousin 040",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c041",
+      "name": "Sample Spouse 041",
+      "short": "Spouse 041",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c042",
+      "name": "Sample Cousin 042",
+      "short": "Cousin 042",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c043",
+      "name": "Sample Spouse 043",
+      "short": "Spouse 043",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c044",
+      "name": "Sample Cousin 044",
+      "short": "Cousin 044",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c045",
+      "name": "Sample Spouse 045",
+      "short": "Spouse 045",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c046",
+      "name": "Sample Cousin 046",
+      "short": "Cousin 046",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c047",
+      "name": "Sample Spouse 047",
+      "short": "Spouse 047",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c048",
+      "name": "Sample Cousin 048",
+      "short": "Cousin 048",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c049",
+      "name": "Sample Spouse 049",
+      "short": "Spouse 049",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c050",
+      "name": "Sample Cousin 050",
+      "short": "Cousin 050",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c051",
+      "name": "Sample Spouse 051",
+      "short": "Spouse 051",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c052",
+      "name": "Sample Cousin 052",
+      "short": "Cousin 052",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c053",
+      "name": "Sample Spouse 053",
+      "short": "Spouse 053",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c054",
+      "name": "Sample Cousin 054",
+      "short": "Cousin 054",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c055",
+      "name": "Sample Spouse 055",
+      "short": "Spouse 055",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c056",
+      "name": "Sample Cousin 056",
+      "short": "Cousin 056",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c057",
+      "name": "Sample Spouse 057",
+      "short": "Spouse 057",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c058",
+      "name": "Sample Cousin 058",
+      "short": "Cousin 058",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c059",
+      "name": "Sample Spouse 059",
+      "short": "Spouse 059",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c060",
+      "name": "Sample Cousin 060",
+      "short": "Cousin 060",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "c061",
+      "name": "Sample Spouse 061",
+      "short": "Spouse 061",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "c062",
+      "name": "Sample Cousin 062",
+      "short": "Cousin 062",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    }
+  ],
+  "unions": [
+    {
+      "a": "c002",
+      "b": "c003",
+      "children": [
+        "c001",
+        "c004"
+      ]
+    },
+    {
+      "a": "c007",
+      "b": "c008",
+      "children": [
+        "c003"
+      ]
+    },
+    {
+      "a": "c009",
+      "b": "c010",
+      "children": [
+        "c005"
+      ]
+    },
+    {
+      "a": "c009",
+      "b": "c011",
+      "children": [
+        "c012"
+      ]
+    },
+    {
+      "a": "c005",
+      "b": "c013",
+      "children": [
+        "c002",
+        "c014",
+        "c015"
+      ]
+    },
+    {
+      "a": "c005",
+      "b": "c016",
+      "children": [
+        "c017",
+        "c018"
+      ]
+    },
+    {
+      "a": "c016",
+      "b": "c019",
+      "children": [
+        "c020",
+        "c021",
+        "c022"
+      ]
+    },
+    {
+      "a": "c016",
+      "b": "c023",
+      "children": [
+        "c024",
+        "c025"
+      ]
+    },
+    {
+      "a": "c026",
+      "b": "c027",
+      "children": [
+        "c009",
+        "c028"
+      ]
+    },
+    {
+      "a": "c029",
+      "b": "c030",
+      "children": [
+        "c026",
+        "c031"
+      ]
+    },
+    {
+      "a": "c032",
+      "b": "c033",
+      "children": [
+        "c029",
+        "c034"
+      ]
+    },
+    {
+      "a": "c004",
+      "b": "c035",
+      "children": [
+        "c036"
+      ]
+    },
+    {
+      "a": "c012",
+      "b": "c037",
+      "children": [
+        "c038"
+      ]
+    },
+    {
+      "a": "c014",
+      "b": "c039",
+      "children": [
+        "c040"
+      ]
+    },
+    {
+      "a": "c015",
+      "b": "c041",
+      "children": [
+        "c042"
+      ]
+    },
+    {
+      "a": "c017",
+      "b": "c043",
+      "children": [
+        "c044"
+      ]
+    },
+    {
+      "a": "c018",
+      "b": "c045",
+      "children": [
+        "c046"
+      ]
+    },
+    {
+      "a": "c020",
+      "b": "c047",
+      "children": [
+        "c048"
+      ]
+    },
+    {
+      "a": "c021",
+      "b": "c049",
+      "children": [
+        "c050"
+      ]
+    },
+    {
+      "a": "c022",
+      "b": "c051",
+      "children": [
+        "c052"
+      ]
+    },
+    {
+      "a": "c024",
+      "b": "c053",
+      "children": [
+        "c054"
+      ]
+    },
+    {
+      "a": "c025",
+      "b": "c055",
+      "children": [
+        "c056"
+      ]
+    },
+    {
+      "a": "c028",
+      "b": "c057",
+      "children": [
+        "c058"
+      ]
+    },
+    {
+      "a": "c031",
+      "b": "c059",
+      "children": [
+        "c060"
+      ]
+    },
+    {
+      "a": "c034",
+      "b": "c061",
+      "children": [
+        "c062"
+      ]
+    }
+  ]
+}

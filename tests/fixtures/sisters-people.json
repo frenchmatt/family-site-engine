@@ -1,0 +1,118 @@
+{
+  "homePersonId": "home",
+  "people": [
+    {
+      "id": "home",
+      "name": "Sample Home",
+      "short": "Home",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Home",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "sisterA",
+      "name": "Sample Sister A",
+      "short": "Sister A",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Parent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "sisterB",
+      "name": "Sample Sister B",
+      "short": "Sister B",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Parent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "man",
+      "name": "Sample Shared Partner",
+      "short": "Shared Partner",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Parent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "otherHusband",
+      "name": "Sample Other Partner",
+      "short": "Other Partner",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Step-parent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "parentA",
+      "name": "Sample Grandparent A",
+      "short": "Grandparent A",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Grandparent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "parentB",
+      "name": "Sample Grandparent B",
+      "short": "Grandparent B",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Grandparent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "childA",
+      "name": "Sample Child A",
+      "short": "Child A",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Half sibling",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "childOther",
+      "name": "Sample Child Other",
+      "short": "Child Other",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Half sibling",
+      "conf": "Confirmed"
+    }
+  ],
+  "unions": [
+    {
+      "a": "parentA",
+      "b": "parentB",
+      "children": [
+        "sisterA",
+        "sisterB"
+      ]
+    },
+    {
+      "a": "sisterA",
+      "b": "man",
+      "children": [
+        "childA"
+      ]
+    },
+    {
+      "a": "sisterB",
+      "b": "man",
+      "children": [
+        "home"
+      ]
+    },
+    {
+      "a": "sisterB",
+      "b": "otherHusband",
+      "children": [
+        "childOther"
+      ]
+    }
+  ]
+}

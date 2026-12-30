@@ -1,0 +1,5 @@
+{
+  "intro": "Questions that are still open.",
+  "asks": [{ "question": "Who was Example Person's parent?", "detail": "The record does not say." }],
+  "note": "Optional note."
+}

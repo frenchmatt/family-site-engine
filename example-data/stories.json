@@ -1,0 +1,9 @@
+[
+  {
+    "id": "example-story",
+    "title": "An example story",
+    "paragraphs": ["Example Person is named in this record."],
+    "sources": [{ "label": "Example source" }],
+    "branches": ["north"]
+  }
+]

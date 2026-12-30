@@ -1,0 +1,33 @@
+{
+  "title": "Example Family",
+  "subtitle": "A short line under the title.",
+  "eyebrow": "North · South",
+  "description": "A family history site.",
+  "homePersonId": "home",
+  "families": [
+    { "id": "north", "label": "North", "color": "#0072B2", "memberIds": ["home", "parentA", "grandA", "grandB"] },
+    { "id": "south", "label": "South", "color": "#E69F00", "memberIds": ["parentB", "grandC", "grandD"] }
+  ],
+  "generationLabels": { "0": "Home", "1": "Parents", "2": "Grandparents" },
+  "treeIntro": "Everyone in the family, with the oldest generation at the top.",
+  "footer": "Notes for the footer.",
+  "mapCenter": [0, 0],
+  "mapZoom": 2,
+  "places": { "Example Town": [0, 0], "Sample Harbor": [1, 1] },
+  "origins": [
+    {
+      "name": "North",
+      "place": "Example Town",
+      "conf": "Confirmed",
+      "note": "Example origin note.",
+      "sources": [{ "label": "Example source" }],
+      "branches": ["north"]
+    },
+    {
+      "name": "South",
+      "place": "Sample Harbor",
+      "conf": "Likely",
+      "branch": "south"
+    }
+  ]
+}

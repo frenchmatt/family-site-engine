@@ -1,0 +1,115 @@
+{
+  "people": [
+    {
+      "id": "home",
+      "name": "Example Person",
+      "short": "Example Person",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Home",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "parentA",
+      "name": "Example Parent A",
+      "short": "Parent A",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Parent",
+      "conf": "Confirmed",
+      "born": "1920",
+      "birthPlace": "Example Town",
+      "spouse": "Example Parent B",
+      "docs": ["example-pdf", "example-html", "example-markdown", "example-text"],
+      "photo": {
+        "kind": "portrait",
+        "file": "photos/example-parent.png",
+        "caption": "Example Parent A",
+        "credit": "Example credit",
+        "sourceUrl": "https://example.com/photo"
+      }
+    },
+    {
+      "id": "parentB",
+      "name": "Example Parent B",
+      "short": "Parent B",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Parent",
+      "conf": "Confirmed",
+      "born": "1922",
+      "birthPlace": "Sample Harbor",
+      "spouse": "Example Parent A"
+    },
+    {
+      "id": "grandA",
+      "name": "Example Grandparent A",
+      "short": "Grandparent A",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Grandparent",
+      "conf": "Likely",
+      "born": "1890",
+      "died": "1960",
+      "birthPlace": "Example Town"
+    },
+    {
+      "id": "grandB",
+      "name": "Example Grandparent B",
+      "short": "Grandparent B",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Grandparent",
+      "conf": "Likely",
+      "born": "1892",
+      "died": "1964"
+    },
+    {
+      "id": "grandC",
+      "name": "Example Grandparent C",
+      "short": "Grandparent C",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Grandparent",
+      "conf": "Lead",
+      "born": "1888"
+    },
+    {
+      "id": "grandD",
+      "name": "Example Grandparent D",
+      "short": "Grandparent D",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Grandparent",
+      "conf": "Confirmed",
+      "born": "1891",
+      "died": "1970",
+      "deathPlace": "Sample Harbor"
+    }
+  ],
+  "unions": [
+    { "a": "grandA", "b": "grandB", "children": ["parentA"] },
+    { "a": "grandC", "b": "grandD", "children": ["parentB"], "lead": true },
+    { "a": "parentA", "b": "parentB", "children": ["home"] }
+  ],
+  "docs": {
+    "example-record": { "label": "Example record", "file": "images/example-record.png" },
+    "example-pdf": { "label": "Example PDF", "file": "docs/example-record.pdf" },
+    "example-html": { "label": "Example HTML", "file": "docs/example-page.html" },
+    "example-markdown": { "label": "Example markdown", "file": "docs/example-note.md" },
+    "example-text": { "label": "Example text", "file": "docs/example-note.txt" }
+  },
+  "paths": [
+    {
+      "id": "example-route",
+      "branch": "north",
+      "title": "Example route",
+      "people": ["parentA"],
+      "stops": [
+        { "place": "Example Town", "when": "1920" },
+        { "place": "Sample Harbor", "when": "1940", "note": "Example stop." }
+      ]
+    }
+  ]
+}

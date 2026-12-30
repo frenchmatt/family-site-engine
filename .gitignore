@@ -1,0 +1,10 @@
+node_modules
+dist
+# Standalone engine builds copy example-data/ into data/.
+# A family site must delete the next line so it can commit its own data/.
+data
+public/data
+public/content
+.template-staging
+*.local
+.DS_Store

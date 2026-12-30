@@ -1,0 +1,34 @@
+{
+  "name": "family-site-engine",
+  "private": true,
+  "version": "1.0.7",
+  "type": "module",
+  "scripts": {
+    "prepare:data": "node scripts/prepare-data.mjs",
+    "dev": "node scripts/prepare-data.mjs && node scripts/copy-data-assets.mjs && vite",
+    "build": "node scripts/prepare-data.mjs && node scripts/copy-data-assets.mjs && tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "node scripts/prepare-data.mjs && vitest run",
+    "lint": "node scripts/prepare-data.mjs && tsc -b --pretty false",
+    "hash:src": "node scripts/hash-src.mjs src",
+    "check:no-family-data": "node scripts/check-no-family-data.mjs",
+    "check:identical-src": "node scripts/check-identical-src.mjs",
+    "package:template": "node scripts/package-template.mjs"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "topola": "^4.4.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/leaflet": "^1.9.16",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}

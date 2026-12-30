@@ -1,0 +1,17 @@
+{
+  "homePersonId": "home",
+  "people": [
+    { "id": "home", "name": "Example Person", "short": "Example Person", "branch": "north", "branchLabel": "North", "relation": "Home", "conf": "Confirmed", "living": true },
+    { "id": "parentA", "name": "Example Parent A", "short": "Parent A", "branch": "north", "branchLabel": "North", "relation": "Parent", "conf": "Confirmed" },
+    { "id": "parentB", "name": "Example Parent B", "short": "Parent B", "branch": "south", "branchLabel": "South", "relation": "Parent", "conf": "Confirmed" },
+    { "id": "grandA", "name": "Example Grandparent A", "short": "Grandparent A", "branch": "north", "branchLabel": "North", "relation": "Grandparent", "conf": "Likely" },
+    { "id": "grandB", "name": "Example Grandparent B", "short": "Grandparent B", "branch": "north", "branchLabel": "North", "relation": "Grandparent", "conf": "Likely" },
+    { "id": "grandC", "name": "Example Grandparent C", "short": "Grandparent C", "branch": "south", "branchLabel": "South", "relation": "Grandparent", "conf": "Lead" },
+    { "id": "grandD", "name": "Example Grandparent D", "short": "Grandparent D", "branch": "south", "branchLabel": "South", "relation": "Grandparent", "conf": "Confirmed" }
+  ],
+  "unions": [
+    { "a": "grandA", "b": "grandB", "children": ["parentA"] },
+    { "a": "grandC", "b": "grandD", "children": ["parentB"], "lead": true },
+    { "a": "parentA", "b": "parentB", "children": ["home"] }
+  ]
+}

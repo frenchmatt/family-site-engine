@@ -1,0 +1,4 @@
+[
+  { "year": 1920, "when": "1920", "branch": "north", "kind": "Birth", "text": "Example Parent A was born.", "people": ["parentA"], "photo": "photos/example-parent.png" },
+  { "year": 1944, "when": "1944", "branch": "south", "kind": "Birth", "text": "Example Person was born.", "people": ["home"] }
+]

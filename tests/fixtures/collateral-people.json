@@ -1,0 +1,211 @@
+{
+  "homePersonId": "home",
+  "people": [
+    {
+      "id": "home",
+      "name": "Sample Home",
+      "short": "Home",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Home",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "sib",
+      "name": "Sample Home Sibling",
+      "short": "Home Sibling",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Sibling",
+      "conf": "Confirmed",
+      "living": true,
+      "siblings": [
+        "home"
+      ]
+    },
+    {
+      "id": "parentA",
+      "name": "Sample Parent A",
+      "short": "Parent A",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Parent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "parentB",
+      "name": "Sample Parent B",
+      "short": "Parent B",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Parent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "grandA",
+      "name": "Sample Grandparent A",
+      "short": "Grandparent A",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Grandparent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "grandB",
+      "name": "Sample Grandparent B",
+      "short": "Grandparent B",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Grandparent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "grandC",
+      "name": "Sample Grandparent C",
+      "short": "Grandparent C",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Grandparent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "grandD",
+      "name": "Sample Grandparent D",
+      "short": "Grandparent D",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Grandparent",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "aunt",
+      "name": "Sample Ancestor Sibling",
+      "short": "Ancestor Sibling",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Aunt",
+      "conf": "Confirmed",
+      "siblings": [
+        "grandA"
+      ],
+      "spouse": "Sample Married In"
+    },
+    {
+      "id": "marriedIn",
+      "name": "Sample Married In",
+      "short": "Married In",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "cousin",
+      "name": "Sample Living Cousin",
+      "short": "Living Cousin",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true,
+      "spouseOf": "cousinSpouse"
+    },
+    {
+      "id": "cousinSpouse",
+      "name": "Sample Cousin Spouse",
+      "short": "Cousin Spouse",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "uncle",
+      "name": "Sample Uncle",
+      "short": "Uncle",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Uncle",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "uncleSpouse",
+      "name": "Sample Uncle Spouse",
+      "short": "Uncle Spouse",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    },
+    {
+      "id": "cousinTwo",
+      "name": "Sample Cousin",
+      "short": "Cousin",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Cousin",
+      "conf": "Confirmed",
+      "living": true
+    },
+    {
+      "id": "greatAunt",
+      "name": "Sample Great Aunt",
+      "short": "Great Aunt",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Great aunt",
+      "conf": "Confirmed",
+      "siblings": ["grandB"],
+      "spouse": "Sample Great Uncle"
+    },
+    {
+      "id": "greatUncle",
+      "name": "Sample Great Uncle",
+      "short": "Great Uncle",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed"
+    }
+  ],
+  "unions": [
+    {
+      "a": "grandA",
+      "b": "grandB",
+      "children": [
+        "parentA",
+        "uncle"
+      ]
+    },
+    {
+      "a": "grandC",
+      "b": "grandD",
+      "children": [
+        "parentB"
+      ]
+    },
+    {
+      "a": "parentA",
+      "b": "parentB",
+      "children": [
+        "home",
+        "sib"
+      ]
+    },
+    {
+      "a": "uncle",
+      "b": "uncleSpouse",
+      "children": [
+        "cousin",
+        "cousinTwo"
+      ]
+    },
+    {
+      "a": "aunt",
+      "b": "marriedIn",
+      "children": []
+    }
+  ]
+}

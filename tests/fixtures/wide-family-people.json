@@ -1,0 +1,958 @@
+{
+  "homePersonId": "w001",
+  "people": [
+    {
+      "id": "w001",
+      "name": "Sample w001",
+      "short": "w001",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Home",
+      "conf": "Confirmed",
+      "born": "1990"
+    },
+    {
+      "id": "w002",
+      "name": "Sample w002",
+      "short": "w002",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Parent",
+      "conf": "Confirmed",
+      "born": "1960"
+    },
+    {
+      "id": "w003",
+      "name": "Sample w003",
+      "short": "w003",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Parent",
+      "conf": "Confirmed",
+      "born": "1962"
+    },
+    {
+      "id": "w004",
+      "name": "Sample w004",
+      "short": "w004",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Grandparent",
+      "conf": "Confirmed",
+      "born": "1930"
+    },
+    {
+      "id": "w005",
+      "name": "Sample w005",
+      "short": "w005",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Grandparent",
+      "conf": "Confirmed",
+      "born": "1932"
+    },
+    {
+      "id": "w006",
+      "name": "Sample w006",
+      "short": "w006",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Grandparent",
+      "conf": "Confirmed",
+      "born": "1931"
+    },
+    {
+      "id": "w007",
+      "name": "Sample w007",
+      "short": "w007",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Grandparent",
+      "conf": "Confirmed",
+      "born": "1933"
+    },
+    {
+      "id": "w008",
+      "name": "Sample w008",
+      "short": "w008",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w009",
+      "name": "Sample w009",
+      "short": "w009",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w010",
+      "name": "Sample w010",
+      "short": "w010",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w011",
+      "name": "Sample w011",
+      "short": "w011",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w012",
+      "name": "Sample w012",
+      "short": "w012",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w013",
+      "name": "Sample w013",
+      "short": "w013",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w014",
+      "name": "Sample w014",
+      "short": "w014",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w015",
+      "name": "Sample w015",
+      "short": "w015",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w016",
+      "name": "Sample w016",
+      "short": "w016",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w017",
+      "name": "Sample w017",
+      "short": "w017",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w018",
+      "name": "Sample w018",
+      "short": "w018",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w019",
+      "name": "Sample w019",
+      "short": "w019",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w020",
+      "name": "Sample w020",
+      "short": "w020",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w021",
+      "name": "Sample w021",
+      "short": "w021",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w022",
+      "name": "Sample w022",
+      "short": "w022",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w023",
+      "name": "Sample w023",
+      "short": "w023",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w024",
+      "name": "Sample w024",
+      "short": "w024",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w025",
+      "name": "Sample w025",
+      "short": "w025",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w026",
+      "name": "Sample w026",
+      "short": "w026",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w027",
+      "name": "Sample w027",
+      "short": "w027",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w028",
+      "name": "Sample w028",
+      "short": "w028",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w029",
+      "name": "Sample w029",
+      "short": "w029",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w030",
+      "name": "Sample w030",
+      "short": "w030",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w031",
+      "name": "Sample w031",
+      "short": "w031",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w032",
+      "name": "Sample w032",
+      "short": "w032",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w033",
+      "name": "Sample w033",
+      "short": "w033",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w034",
+      "name": "Sample w034",
+      "short": "w034",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w035",
+      "name": "Sample w035",
+      "short": "w035",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w036",
+      "name": "Sample w036",
+      "short": "w036",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w037",
+      "name": "Sample w037",
+      "short": "w037",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w038",
+      "name": "Sample w038",
+      "short": "w038",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w039",
+      "name": "Sample w039",
+      "short": "w039",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w040",
+      "name": "Sample w040",
+      "short": "w040",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w041",
+      "name": "Sample w041",
+      "short": "w041",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w042",
+      "name": "Sample w042",
+      "short": "w042",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w043",
+      "name": "Sample w043",
+      "short": "w043",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w044",
+      "name": "Sample w044",
+      "short": "w044",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w045",
+      "name": "Sample w045",
+      "short": "w045",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w046",
+      "name": "Sample w046",
+      "short": "w046",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w047",
+      "name": "Sample w047",
+      "short": "w047",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w048",
+      "name": "Sample w048",
+      "short": "w048",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w049",
+      "name": "Sample w049",
+      "short": "w049",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w050",
+      "name": "Sample w050",
+      "short": "w050",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w051",
+      "name": "Sample w051",
+      "short": "w051",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w052",
+      "name": "Sample w052",
+      "short": "w052",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w053",
+      "name": "Sample w053",
+      "short": "w053",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w054",
+      "name": "Sample w054",
+      "short": "w054",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w055",
+      "name": "Sample w055",
+      "short": "w055",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w056",
+      "name": "Sample w056",
+      "short": "w056",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w057",
+      "name": "Sample w057",
+      "short": "w057",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w058",
+      "name": "Sample w058",
+      "short": "w058",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w059",
+      "name": "Sample w059",
+      "short": "w059",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w060",
+      "name": "Sample w060",
+      "short": "w060",
+      "branch": "north",
+      "branchLabel": "North",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w061",
+      "name": "Sample w061",
+      "short": "w061",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w062",
+      "name": "Sample w062",
+      "short": "w062",
+      "branch": "east",
+      "branchLabel": "East",
+      "relation": "Spouse",
+      "conf": "Confirmed",
+      "born": "1941"
+    },
+    {
+      "id": "w063",
+      "name": "Sample w063",
+      "short": "w063",
+      "branch": "south",
+      "branchLabel": "South",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1970"
+    },
+    {
+      "id": "w064",
+      "name": "Sample w064",
+      "short": "w064",
+      "branch": "west",
+      "branchLabel": "West",
+      "relation": "Relative",
+      "conf": "Confirmed",
+      "born": "1940"
+    }
+  ],
+  "unions": [
+    {
+      "a": "w002",
+      "b": "w003",
+      "children": [
+        "w001"
+      ]
+    },
+    {
+      "a": "w004",
+      "b": "w005",
+      "children": [
+        "w002"
+      ]
+    },
+    {
+      "a": "w006",
+      "b": "w007",
+      "children": [
+        "w003"
+      ]
+    },
+    {
+      "a": "w007",
+      "b": "w008",
+      "children": [
+        "w009"
+      ]
+    },
+    {
+      "a": "w006",
+      "b": "w010",
+      "children": [
+        "w011"
+      ]
+    },
+    {
+      "a": "w009",
+      "b": "w012",
+      "children": [
+        "w013"
+      ]
+    },
+    {
+      "a": "w011",
+      "b": "w014",
+      "children": [
+        "w015"
+      ]
+    },
+    {
+      "a": "w013",
+      "b": "w016",
+      "children": [
+        "w017"
+      ]
+    },
+    {
+      "a": "w015",
+      "b": "w018",
+      "children": [
+        "w019"
+      ]
+    },
+    {
+      "a": "w017",
+      "b": "w020",
+      "children": [
+        "w021"
+      ]
+    },
+    {
+      "a": "w019",
+      "b": "w022",
+      "children": [
+        "w023"
+      ]
+    },
+    {
+      "a": "w021",
+      "b": "w024",
+      "children": [
+        "w025"
+      ]
+    },
+    {
+      "a": "w023",
+      "b": "w026",
+      "children": [
+        "w027"
+      ]
+    },
+    {
+      "a": "w025",
+      "b": "w028",
+      "children": [
+        "w029"
+      ]
+    },
+    {
+      "a": "w027",
+      "b": "w030",
+      "children": [
+        "w031"
+      ]
+    },
+    {
+      "a": "w029",
+      "b": "w032",
+      "children": [
+        "w033"
+      ]
+    },
+    {
+      "a": "w031",
+      "b": "w034",
+      "children": [
+        "w035"
+      ]
+    },
+    {
+      "a": "w033",
+      "b": "w036",
+      "children": [
+        "w037"
+      ]
+    },
+    {
+      "a": "w035",
+      "b": "w038",
+      "children": [
+        "w039"
+      ]
+    },
+    {
+      "a": "w037",
+      "b": "w040",
+      "children": [
+        "w041"
+      ]
+    },
+    {
+      "a": "w039",
+      "b": "w042",
+      "children": [
+        "w043"
+      ]
+    },
+    {
+      "a": "w041",
+      "b": "w044",
+      "children": [
+        "w045"
+      ]
+    },
+    {
+      "a": "w043",
+      "b": "w046",
+      "children": [
+        "w047"
+      ]
+    },
+    {
+      "a": "w045",
+      "b": "w048",
+      "children": [
+        "w049"
+      ]
+    },
+    {
+      "a": "w047",
+      "b": "w050",
+      "children": [
+        "w051"
+      ]
+    },
+    {
+      "a": "w049",
+      "b": "w052",
+      "children": [
+        "w053"
+      ]
+    },
+    {
+      "a": "w051",
+      "b": "w054",
+      "children": [
+        "w055"
+      ]
+    },
+    {
+      "a": "w053",
+      "b": "w056",
+      "children": [
+        "w057"
+      ]
+    },
+    {
+      "a": "w055",
+      "b": "w058",
+      "children": [
+        "w059"
+      ]
+    },
+    {
+      "a": "w057",
+      "b": "w060",
+      "children": [
+        "w061"
+      ]
+    },
+    {
+      "a": "w059",
+      "b": "w062",
+      "children": [
+        "w063"
+      ]
+    }
+  ],
+  "families": [
+    {
+      "id": "north",
+      "label": "North",
+      "color": "#0072B2",
+      "memberIds": [
+        "w001",
+        "w002",
+        "w004",
+        "w008",
+        "w012",
+        "w016",
+        "w020",
+        "w024",
+        "w028",
+        "w032",
+        "w036",
+        "w040",
+        "w044",
+        "w048",
+        "w052",
+        "w056",
+        "w060"
+      ]
+    },
+    {
+      "id": "south",
+      "label": "South",
+      "color": "#0072B2",
+      "memberIds": [
+        "w003",
+        "w006",
+        "w011",
+        "w015",
+        "w019",
+        "w023",
+        "w027",
+        "w031",
+        "w035",
+        "w039",
+        "w043",
+        "w047",
+        "w051",
+        "w055",
+        "w059",
+        "w063"
+      ]
+    },
+    {
+      "id": "east",
+      "label": "East",
+      "color": "#0072B2",
+      "memberIds": [
+        "w005",
+        "w010",
+        "w014",
+        "w018",
+        "w022",
+        "w026",
+        "w030",
+        "w034",
+        "w038",
+        "w042",
+        "w046",
+        "w050",
+        "w054",
+        "w058",
+        "w062"
+      ]
+    },
+    {
+      "id": "west",
+      "label": "West",
+      "color": "#0072B2",
+      "memberIds": [
+        "w007",
+        "w009",
+        "w013",
+        "w017",
+        "w021",
+        "w025",
+        "w029",
+        "w033",
+        "w037",
+        "w041",
+        "w045",
+        "w049",
+        "w053",
+        "w057",
+        "w061",
+        "w064"
+      ]
+    }
+  ]
+}

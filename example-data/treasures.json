@@ -1,0 +1,7 @@
+[
+  { "file": "images/example-record.png", "title": "Example record", "year": 1920, "branch": "north", "caption": "An example document scan." },
+  { "file": "docs/example-record.pdf", "title": "Example PDF", "year": 1921, "branch": "north", "caption": "An example PDF proof." },
+  { "file": "docs/example-page.html", "title": "Example HTML", "year": 1922, "branch": "south", "caption": "An example HTML proof." },
+  { "file": "docs/example-note.md", "title": "Example markdown", "year": 1923, "branch": "north", "caption": "An example markdown proof." },
+  { "file": "docs/example-note.txt", "title": "Example text", "year": 1924, "branch": "south", "caption": "An example text proof." }
+]

@@ -1,0 +1,42 @@
+{
+  "homePersonId": "home",
+  "people": [
+    { "id": "home", "name": "Example Home", "short": "Home", "branch": "north", "branchLabel": "North", "relation": "Home", "conf": "Confirmed", "living": true },
+    { "id": "homeSib", "name": "Example Home Sibling", "short": "Home Sibling", "branch": "north", "branchLabel": "North", "relation": "Sibling", "conf": "Confirmed", "living": true },
+    { "id": "parentTwo", "name": "Example Two Partner", "short": "Two Partner", "branch": "north", "branchLabel": "North", "relation": "Parent", "conf": "Confirmed" },
+    { "id": "wifeA", "name": "Example Partner A", "short": "Partner A", "branch": "north", "branchLabel": "North", "relation": "Parent", "conf": "Confirmed" },
+    { "id": "wifeB", "name": "Example Partner B", "short": "Partner B", "branch": "south", "branchLabel": "South", "relation": "Parent", "conf": "Confirmed" },
+    { "id": "halfA1", "name": "Example Half A1", "short": "Half A1", "branch": "north", "branchLabel": "North", "relation": "Half sibling", "conf": "Confirmed" },
+    { "id": "halfA2", "name": "Example Half A2", "short": "Half A2", "branch": "north", "branchLabel": "North", "relation": "Half sibling", "conf": "Confirmed" },
+    { "id": "halfB1", "name": "Example Half B1", "short": "Half B1", "branch": "south", "branchLabel": "South", "relation": "Half sibling", "conf": "Confirmed" },
+    { "id": "spouseA1", "name": "Example Spouse A1", "short": "Spouse A1", "branch": "north", "branchLabel": "North", "relation": "Spouse", "conf": "Confirmed" },
+    { "id": "spouseB1", "name": "Example Spouse B1", "short": "Spouse B1", "branch": "south", "branchLabel": "South", "relation": "Spouse", "conf": "Confirmed" },
+    { "id": "childA1", "name": "Example Child A1", "short": "Child A1", "branch": "north", "branchLabel": "North", "relation": "Cousin", "conf": "Confirmed" },
+    { "id": "childB1", "name": "Example Child B1", "short": "Child B1", "branch": "south", "branchLabel": "South", "relation": "Cousin", "conf": "Confirmed" },
+    { "id": "spouseChildA1", "name": "Example Spouse Child A1", "short": "Spouse Child A1", "branch": "north", "branchLabel": "North", "relation": "Spouse", "conf": "Confirmed" },
+    { "id": "grandA1", "name": "Example Grandchild A1", "short": "Grandchild A1", "branch": "north", "branchLabel": "North", "relation": "Cousin", "conf": "Confirmed", "living": true },
+    { "id": "elderThree", "name": "Example Three Partner", "short": "Three Partner", "branch": "north", "branchLabel": "North", "relation": "Grandparent", "conf": "Confirmed" },
+    { "id": "partnerC", "name": "Example Partner C", "short": "Partner C", "branch": "north", "branchLabel": "North", "relation": "Grandparent", "conf": "Confirmed" },
+    { "id": "partnerD", "name": "Example Partner D", "short": "Partner D", "branch": "north", "branchLabel": "North", "relation": "Grandparent", "conf": "Likely" },
+    { "id": "partnerE", "name": "Example Partner E", "short": "Partner E", "branch": "south", "branchLabel": "South", "relation": "Grandparent", "conf": "Confirmed" },
+    { "id": "halfC1", "name": "Example Half C1", "short": "Half C1", "branch": "north", "branchLabel": "North", "relation": "Half sibling", "conf": "Confirmed" },
+    { "id": "halfD1", "name": "Example Half D1", "short": "Half D1", "branch": "north", "branchLabel": "North", "relation": "Half sibling", "conf": "Confirmed" },
+    { "id": "halfE1", "name": "Example Half E1", "short": "Half E1", "branch": "south", "branchLabel": "South", "relation": "Half sibling", "conf": "Confirmed" },
+    { "id": "spouseC1", "name": "Example Spouse C1", "short": "Spouse C1", "branch": "north", "branchLabel": "North", "relation": "Spouse", "conf": "Confirmed" },
+    { "id": "childC1", "name": "Example Child C1", "short": "Child C1", "branch": "north", "branchLabel": "North", "relation": "Cousin", "conf": "Confirmed" },
+    { "id": "spouseChildC1", "name": "Example Spouse Child C1", "short": "Spouse Child C1", "branch": "north", "branchLabel": "North", "relation": "Spouse", "conf": "Confirmed" },
+    { "id": "grandC1", "name": "Example Grandchild C1", "short": "Grandchild C1", "branch": "north", "branchLabel": "North", "relation": "Cousin", "conf": "Confirmed", "living": true }
+  ],
+  "unions": [
+    { "a": "elderThree", "b": "partnerC", "children": ["parentTwo", "halfC1"] },
+    { "a": "elderThree", "b": "partnerD", "children": ["halfD1"] },
+    { "a": "elderThree", "b": "partnerE", "children": ["halfE1"] },
+    { "a": "parentTwo", "b": "wifeA", "children": ["home", "homeSib", "halfA1", "halfA2"] },
+    { "a": "parentTwo", "b": "wifeB", "children": ["halfB1"] },
+    { "a": "halfA1", "b": "spouseA1", "children": ["childA1"] },
+    { "a": "halfB1", "b": "spouseB1", "children": ["childB1"] },
+    { "a": "childA1", "b": "spouseChildA1", "children": ["grandA1"] },
+    { "a": "halfC1", "b": "spouseC1", "children": ["childC1"] },
+    { "a": "childC1", "b": "spouseChildC1", "children": ["grandC1"] }
+  ]
+}
